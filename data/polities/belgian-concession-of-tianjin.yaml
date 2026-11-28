@@ -1,0 +1,23 @@
+id: belgian-concession-of-tianjin
+names:
+  - text: Belgian concession of Tianjin
+    lang: en
+    start: 1902-02-06
+    end: "1931"
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961754
+  - text: Belgische concessie in Tianjin
+    lang: nl
+    start: 1902-02-06
+    end: "1931"
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961754
+  - text: Belgische concessie in Tianjin
+    lang: und
+    start: 1902-02-06
+    end: "1931"
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961754

@@ -1,0 +1,30 @@
+id: danzig-under-allied-administration
+names:
+  - text: Danzig unter alliierter Verwaltung
+    lang: de
+    start: 1920-01-10
+    end: 1920-11-15
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2971093
+  - text: Danzig under Allied administration
+    lang: en
+    start: 1920-01-10
+    end: 1920-11-15
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2971093
+  - text: Gdańsk pod administracją aliancką
+    lang: pl
+    start: 1920-01-10
+    end: 1920-11-15
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2971093
+  - text: Danzig unter alliierter Verwaltung
+    lang: und
+    start: 1920-01-10
+    end: 1920-11-15
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2971093

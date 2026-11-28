@@ -1,0 +1,157 @@
+id: japan
+wikidata: Q17
+names:
+  - text: اليابان
+    lang: ar
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japonsko
+    lang: cs
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japan
+    lang: da
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japan
+    lang: de
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japan
+    lang: en
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japon
+    lang: fr
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japán
+    lang: hu
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Jepang
+    lang: id
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Giappone
+    lang: it
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: 日本
+    lang: ja
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: 일본
+    lang: ko
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: 日本
+    lang: ko-Hani
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Iaponia
+    lang: la
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japan
+    lang: nl
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japonia
+    lang: pl
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japão
+    lang: pt
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Япония
+    lang: ru
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japan
+    lang: sv
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Japonya
+    lang: tr
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: 日本 Japan
+    lang: und
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: Nhật Bản
+    lang: vi
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778
+  - text: 日本
+    lang: zh
+    start: 1947-05-03
+    end: 1952-04-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2694478, 2889778

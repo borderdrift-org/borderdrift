@@ -1,0 +1,24 @@
+id: us-military-administration-of-the-ryukyu-islands
+wikidata: Q55527
+names:
+  - text: US Military Administration of the Ryukyu Islands
+    lang: en
+    start: 1945-06-22
+    end: 1950-12-15
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2970669
+  - text: 琉球列島米国軍政府
+    lang: ja
+    start: 1945-06-22
+    end: 1950-12-15
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2970669
+  - text: US Military Administration of the Ryukyu Islands
+    lang: und
+    start: 1945-06-22
+    end: 1950-12-15
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2970669

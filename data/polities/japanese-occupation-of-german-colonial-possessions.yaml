@@ -1,0 +1,59 @@
+id: japanese-occupation-of-german-colonial-possessions
+wikidata: Q4342049
+names:
+  - text: الاحتلال الياباني للممتلكات الاستعمارية الألمانية
+    lang: ar
+    start: 1914-10-21
+    end: 1919-06-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961775
+  - text: Падзенне Германскай Мікранэзіі
+    lang: be
+    start: 1914-10-21
+    end: 1919-06-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961775
+  - text: Japanese occupation of German colonial possessions
+    lang: en
+    start: 1914-10-21
+    end: 1919-06-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961775
+  - text: Mikronézia az első világháborúban
+    lang: hu
+    start: 1914-10-21
+    end: 1919-06-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961775
+  - text: 日本のドイツ植民地占領
+    lang: ja
+    start: 1914-10-21
+    end: 1919-06-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961775
+  - text: 일본 점령하의 독일 식민지
+    lang: ko
+    start: 1914-10-21
+    end: 1919-06-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961775
+  - text: Падение Германской Микронезии
+    lang: ru
+    start: 1914-10-21
+    end: 1919-06-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961775
+  - text: 日本のドイツ植民地占領
+    lang: und
+    start: 1914-10-21
+    end: 1919-06-28
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2961775
