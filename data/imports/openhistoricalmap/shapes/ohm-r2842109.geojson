@@ -1,6 +1,6 @@
 {
 "type": "Feature",
-"properties": {"id":"ohm-r2842109","edge_precision":"unknown","ohm_relation":2842109,"ohm_version":62,"ohm_timestamp":"2026-08-26T18:55:31Z"},
+"properties": {"id":"ohm-r2842109","edge_precision":"unknown","ohm_relation":2842109,"ohm_version":72,"ohm_timestamp":"2026-11-07T10:31:29Z"},
 "geometry": {"type": "MultiPolygon", "coordinates": [
 [
 [

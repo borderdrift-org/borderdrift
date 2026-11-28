@@ -1,8 +1,57 @@
 id: u-s-naval-base-subic-bay
 wikidata: Q1458014
 names:
+  - text: base navale de Subic Bay
+    lang: fr
+    start: 1946-07-04
+    end: 1959-12-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2697345
+  - text: בסיס הצי סאביק ביי
+    lang: he
+    start: 1946-07-04
+    end: 1959-12-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2697345
+  - text: スービック海軍基地(アメリカ)
+    lang: ja
+    start: 1946-07-04
+    end: 1959-12-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2697345
+  - text: 수빅만 미 해군 기지
+    lang: ko
+    start: 1946-07-04
+    end: 1959-12-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2697345
+  - text: Subic Bay Naval Base
+    lang: nl
+    start: 1946-07-04
+    end: 1959-12-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2697345
   - text: U.S. Naval Base Subic Bay
     lang: und
+    start: 1946-07-04
+    end: 1959-12-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2697345
+  - text: Căn cứ Hải quân Hoa Kỳ Vịnh Subic
+    lang: vi
+    start: 1946-07-04
+    end: 1959-12-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2697345
+  - text: 蘇比克灣海軍基地(美国)
+    lang: zh
     start: 1946-07-04
     end: 1959-12-07
     sources:

@@ -1,0 +1,23 @@
+id: japanese-occupation-of-kiaochow
+names:
+  - text: Japanische Besetzung Kiautschous
+    lang: de
+    start: 1914-11-07
+    end: 1922-12-10
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2971055
+  - text: Japanese occupation of Kiaochow
+    lang: en
+    start: 1914-11-07
+    end: 1922-12-10
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2971055
+  - text: Japanese occupation of Kiautschou
+    lang: und
+    start: 1914-11-07
+    end: 1922-12-10
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2971055
