@@ -1,0 +1,457 @@
+id: german-new-guinea
+names:
+  - text: غينيا الجديدة الألمانية
+    lang: ar
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Nueva Guinea Alemana
+    lang: ast
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: آلمان یئنی گینه‌سی
+    lang: azb
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Нямецкая Новая Гвінэя
+    lang: be-tarask
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Германска Нова Гвинея
+    lang: bg
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: জার্মান নিউ গিনি
+    lang: bn
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Nova Guinea Alemanya
+    lang: ca
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Německá Nová Guinea
+    lang: cs
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Gini Newydd Almaenig
+    lang: cy
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Tysk Ny Guinea
+    lang: da
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Deutsch-Neuguinea
+    lang: de
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Γερμανική Νέα Γουινέα
+    lang: el
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: German New Guinea
+    lang: en
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Germana Novgvineo
+    lang: eo
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Nueva Guinea Alemana
+    lang: es
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Saksa Uus-Guinea
+    lang: et
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Alemaniar Ginea Berria
+    lang: eu
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: گینه نو آلمان
+    lang: fa
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Saksan Uusi-Guinea
+    lang: fi
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Nouvelle-Guinée allemande
+    lang: fr
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Nua-Ghuine Ghearmánach
+    lang: ga
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Nova Guinea alemá
+    lang: gl
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: גינאה החדשה הגרמנית
+    lang: he
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Német Új-Guinea
+    lang: hu
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Nugini Jerman
+    lang: id
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Nuova Guinea Tedesca
+    lang: it
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Nuova Guinea tedesca
+    lang: it
+    start: 1906-03-31
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777
+  - text: ドイツ領ニューギニア
+    lang: ja
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: 독일령 뉴기니
+    lang: ko
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Vokietijos Naujoji Gvinėja
+    lang: lt
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Vācu Jaungvineja
+    lang: lv
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: जर्मन न्यू गिनी
+    lang: mr
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: New Guinea Deutsch
+    lang: ms
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Tysk Ny-Guinea
+    lang: nb
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Duits-Nieuw-Guinea
+    lang: nl
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Tysk Ny-Guinea
+    lang: nn
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Nòva Guinèa Alemanda
+    lang: oc
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Nowa Gwinea Niemiecka
+    lang: pl
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: جرمن نیو گینیا
+    lang: pnb
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Nova Guiné Alemã
+    lang: pt
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Noua Guinee Germană
+    lang: ro
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Германская Новая Гвинея
+    lang: ru
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Нїмецька Нова Ґвінея
+    lang: rue
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Nemška Nova Gvineja
+    lang: sl
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Siamani Niu Kini
+    lang: sm
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Немачка Нова Гвинеја
+    lang: sr
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Tyska Nya Guinea
+    lang: sv
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: జర్మనీ న్యూ గినియా
+    lang: te
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: นิวกินีของเยอรมนี
+    lang: th
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Siaman Niugini
+    lang: tpi
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Alman Yeni Ginesi
+    lang: tr
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Герман Яңа Гвинея
+    lang: tt
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: Німецька Нова Гвінея
+    lang: uk
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Deutsch-Neuguinea
+    lang: und
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: جرمن نیو گنی
+    lang: ur
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Germaniya Yangi Gvineyasi
+    lang: uz
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: Nova Guinea Todésca
+    lang: vec
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: New Guinea thuộc Đức
+    lang: vi
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: 德屬新幾內亞
+    lang: zh
+    start: 1899-02-12
+    end: 1914-10-21
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2889769, 2961777, 2961778, 2961779
+  - text: 德属新几内亚
+    lang: zh-cn
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: 德属新几内亚
+    lang: zh-hans
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: 德屬新幾內亞
+    lang: zh-hant
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: 德屬新畿內亞
+    lang: zh-hk
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: 德属新几内亚
+    lang: zh-sg
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779
+  - text: 德屬新幾內亞
+    lang: zh-tw
+    start: 1899-02-12
+    end: 1906-03-31
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 2961778, 2961779

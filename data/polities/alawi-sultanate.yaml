@@ -1,0 +1,38 @@
+id: alawi-sultanate
+wikidata: Q131429368
+names:
+  - text: السلطنة الشريفة
+    lang: ar
+    start: 1769-03-10
+    end: 1907-08-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2963549
+  - text: Alawi Sultanate
+    lang: en
+    start: 1769-03-10
+    end: 1907-08-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2963549
+  - text: Sultanato alauí
+    lang: es
+    start: 1769-03-10
+    end: 1907-08-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2963549
+  - text: 알라위 술탄국
+    lang: ko
+    start: 1769-03-10
+    end: 1907-08-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2963549
+  - text: السلطنة الشريفة
+    lang: und
+    start: 1769-03-10
+    end: 1907-08-07
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2963549
