@@ -577,6 +577,13 @@ The vision is large on purpose. These are the levers, in the order to reach for 
   Measured again in section 6 of the measurements. The rest of the plan's likely fixes (merging
   layers, a pixel cap while moving, label limits) weren't measured to matter enough to do now.
 
+- **Step 5, detail and coasts, part 1** (2026-11-22/29): the cost of finer OpenHistoricalMap
+  borders measured (section 7 of the measurements), and the maintainers chose about 100 m with
+  tiles to zoom 9. The import is set to 0.001°; the default map's tiles go to zoom 9 and every
+  other set stays at 7, each with its own `maxzoom` in `tiles.json`. With today's data this adds
+  43 MB (396 to 438 MB); the re-import at 100 m, with Europe, comes next, after pull request 49
+  (gap filling) was merged, and replaces pull request 48 (an older snapshot at 500 m).
+
 **Question 13 and the show-ready slice, approved 2026-11-20:**
 
 - **Question 13:** the show-ready slice (S1–S6) comes first, after step 1 and before step 2.

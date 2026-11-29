@@ -436,7 +436,10 @@ some environments, so the "Measure OpenHistoricalMap's coverage" workflow runs i
   and geometry. Then `npm run build-data` writes `public/data/` (gitignored), which the site
   loads:
   - `tiles/<version>/{z}/{x}/{y}.pbf`: vector tiles, one version per era (Phase 5 step 4; empty
-    tiles aren't written), zoom 0–7, source-layer `borders` (the
+    tiles aren't written), zoom 0–9 for the default map (`DEFAULT_MAP_MAX_ZOOM`, Phase 6 step 5)
+    and 0–7 for every other set (`TILE_MAX_ZOOM`; `tiles.json` gives each extra set its own
+    `maxzoom`, which the map's sources use; "what each source says here" reads zoom 7,
+    `SPOT_ZOOM`), source-layer `borders` (the
     fills) and `lines` (the border lines, written apart by `scripts/lib/outlines.ts` without the
     cuts along an import's edge or the stretches more than 2 km out to sea). The de jure and
     second-opinion tile sets have the same two layers, and the map draws every border line from
@@ -477,7 +480,8 @@ some environments, so the "Measure OpenHistoricalMap's coverage" workflow runs i
 - **`end` is exclusive:** it's the first day a statement no longer applied, or `ongoing`, or
   `unknown`. Convert sources that give the *last* day. CShapes' `gwedate` is inclusive, so add
   one day.
-- **OpenHistoricalMap import:** admin_level=2 boundaries become `administers` assertions, from
+- **OpenHistoricalMap import:** simplified to 0.001° (about 100 m) since Phase 6 step 5
+  (2026-11-22; 0.005° before; measured in docs/measurements, section 7). admin_level=2 boundaries become `administers` assertions, from
   the areas in its `CONFIG.areas` (East Asia and, since 2026-09-29, Europe 25°W–45°E, 34–72°N,
   both 1900–1950), recorded in the manifest as `settings.areas`; the build reads either that or
   an older single `settings.bbox` (`importSettings`). A relation reaching two areas is kept once,
