@@ -189,6 +189,13 @@
       kind: same-state
     - polity: japan-1947-1952
       kind: same-state
+    - polity: japan
+      kind: same-state
+      why: >-
+        Our polity is Japan (Wikidata Q17) from 3 May 1947, from OpenHistoricalMap relations
+        2694478 and 2889778: the same relations as japan-1947-1947 and japan-1947-1952 before
+        OpenHistoricalMap tagged them with a Wikidata ID, so the re-import of 2026-11-29 grouped
+        them under a new ID. The same state as before 1947, under CShapes' one code, 740.
 
 - unit: cshapes-750 # India
   matches:
