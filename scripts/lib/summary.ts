@@ -347,6 +347,16 @@ const asMultiPolygon = (geometry: ShapeFeature['geometry'] | undefined): MultiPo
 };
 
 /** Writes the summary as Markdown for a pull request comment (or the check's summary page). */
+/** Polities in both copies that are the subject or object of records in `base` but of none in `head`. */
+export function politiesLeftWithoutRecords(base: Dataset, head: Dataset): string[] {
+  const mentioned = (ds: Dataset) =>
+    new Set(ds.assertions.flatMap(({ value }) => value.flatMap((a) => [a.subject, ...(a.object ? [a.object] : [])])));
+  const before = mentioned(base);
+  const after = mentioned(head);
+  const stillThere = new Set(head.polities.map(({ value }) => value.id));
+  return [...before].filter((id) => !after.has(id) && stillThere.has(id)).sort();
+}
+
 export function renderSummary(base: Dataset, head: Dataset, changes: DataChanges, context: SummaryContext = {}, options: RenderOptions = {}): string {
   const maxLines = options.maxLines ?? Infinity;
   const out: string[] = [SUMMARY_MARKER, '## Data-change summary', ''];
@@ -466,6 +476,18 @@ export function renderSummary(base: Dataset, head: Dataset, changes: DataChanges
   ];
   if (removedIds.length > 0) {
     flags.push(`- **IDs removed:** ${removedIds.map((id) => code(id)).join(', ')}. IDs are permanent once published, and links to them would stop working.`);
+  }
+  // A polity that still exists but has lost every record: usually its source regrouped the same
+  // records under a new ID (OpenHistoricalMap adding a Wikidata ID did this to post-1947 Japan in
+  // the re-import of 2026-11-29). Links to it would show nothing, and crosswalk lines naming it
+  // stop applying, so a contested area can appear between a state and itself.
+  const emptied = politiesLeftWithoutRecords(base, head);
+  if (emptied.length > 0) {
+    const inCrosswalk = new Set(head.crosswalks.flatMap(({ value }) => value.flatMap((entry) => entry.matches.map((m) => m.polity))));
+    flags.push(
+      `- **Polities left with no records:** ${emptied.map((id) => code(id) + (inCrosswalk.has(id) ? ' (named in a crosswalk)' : '')).join(', ')}. ` +
+        'Usually the source regrouped the same records under a new ID. IDs are permanent once published: check that the new ID is linked in the crosswalks, as the old one was.',
+    );
   }
   const imported = [...new Set(
     [...changes.assertions, ...changes.shapes, ...changes.polities]

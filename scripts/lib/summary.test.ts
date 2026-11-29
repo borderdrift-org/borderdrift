@@ -13,6 +13,7 @@ import {
   manifestChanges,
   mapFilesTouched,
   plain,
+  politiesLeftWithoutRecords,
   renderSummary,
   sameValue,
   SUMMARY_MARKER,
@@ -247,6 +248,19 @@ describe('renderSummary', () => {
   it('flags what needs the maintainers: licenses and removed IDs', () => {
     expect(text).toContain('**A license file is changed:** `data/imports/test-import/LICENSE.md`');
     expect(text).toContain('**IDs removed:** `testland-treaty`');
+  });
+
+  it('flags a polity that keeps its file but loses every record, as when a source regroups it under a new ID', () => {
+    const before = dataset({ assertions: [{ file: 'data/imports/test-import/assertions.yaml', value: [record()] }] });
+    const after = dataset({
+      assertions: [{ file: 'data/imports/test-import/assertions.yaml', value: [record({ subject: 'otherland' })] }],
+      crosswalks: [{ file: 'data/imports/test-import/polity-crosswalk.yaml', value: [{ unit: 'test-unit', matches: [{ polity: 'testland', kind: 'same-state' }] }] }],
+    });
+    expect(politiesLeftWithoutRecords(before, after)).toEqual(['testland']);
+    const summary = renderSummary(before, after, compareDatasets(before, after), { problems: [] });
+    expect(summary).toContain('**Polities left with no records:** `testland` (named in a crosswalk)');
+    // Nothing to flag when the records stay with their polity.
+    expect(politiesLeftWithoutRecords(before, before)).toEqual([]);
   });
 
   it('escapes names written by the pull request', () => {

@@ -26,8 +26,10 @@ It says, in words:
 
 - **For the maintainers** (at the top): things that always need a maintainer's decision, such as a
   changed license, a changed import manifest, crosswalk links, removed IDs (which would break
-  shared links), and changes inside import folders (which should come from a re-import, never a
-  hand edit).
+  shared links), polities left with no records (usually the source regrouped them under a new ID:
+  check that the new ID is linked in the crosswalks, or a state can show as contested with
+  itself), and changes inside import folders (which should come from a re-import, never a hand
+  edit).
 - **What it changes elsewhere on the map:** contested areas, "sources differ" areas, and land
   areas that appear, disappear, or change, day by day. A one-line change to a crosswalk can move
   these across a whole country, which the file diff never shows.
