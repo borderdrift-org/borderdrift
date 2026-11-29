@@ -69,6 +69,12 @@ export const SECOND_OPINION_FOLDERS = ['data/imports/cliopatria/'];
 export const isSecondOpinion = (file: string) => SECOND_OPINION_FOLDERS.some((folder) => file.startsWith(folder));
 /** Highest zoom with its own tiles. At zoom 7 a tile unit is about 40 m, finer than the data. */
 const TILE_MAX_ZOOM = 7;
+/**
+ * The default map (OpenHistoricalMap) has tiles to zoom 9 (Phase 6 step 5, decided 2026-11-22):
+ * its borders are imported at about 100 m, which zoom 7's tiles can't show. Every other tile set
+ * stops at TILE_MAX_ZOOM, and tiles.json gives each set its own highest zoom.
+ */
+const DEFAULT_MAP_MAX_ZOOM = 9;
 /** Stands in for "no end yet" in day-number comparisons: a day far in the future. */
 export const FAR_FUTURE = 99_999_999;
 /** How many fill colors the map's palette has (see src/map/historical.ts). */
@@ -1547,6 +1553,8 @@ export interface TimedTileSet {
   bounds: Bounds;
   sources?: string[];
   extraLayers?: ExtraLayers;
+  /** Its highest zoom, if not TILE_MAX_ZOOM (the default map's is DEFAULT_MAP_MAX_ZOOM). */
+  maxZoom?: number;
 }
 
 /** The days a feature is drawn: from s0 until its last possible end (e1 when it has one), exclusive. */
@@ -1596,12 +1604,12 @@ function main(): void {
    * two eras with the same contents share their tiles.
    */
   const writtenVersions = new Map<string, { count: number; bytes: number }>();
-  const writeTiles = (dir: string, layer: string, collection: GeoJSON.FeatureCollection, bounds: Bounds, extraLayers?: ExtraLayers, minZoom = 0) => {
-    const version = createHash('sha256').update(dir).update(JSON.stringify(collection)).update(JSON.stringify(extraLayers ?? null)).digest('hex').slice(0, 12);
+  const writeTiles = (dir: string, layer: string, collection: GeoJSON.FeatureCollection, bounds: Bounds, extraLayers?: ExtraLayers, minZoom = 0, maxZoom = TILE_MAX_ZOOM) => {
+    const version = createHash('sha256').update(dir).update(String(maxZoom)).update(JSON.stringify(collection)).update(JSON.stringify(extraLayers ?? null)).digest('hex').slice(0, 12);
     if (!writtenVersions.has(version)) {
       let count = 0;
       let bytes = 0;
-      for (const tile of buildTiles(collection, { layer, minZoom, maxZoom: TILE_MAX_ZOOM, bounds, extraLayers })) {
+      for (const tile of buildTiles(collection, { layer, minZoom, maxZoom, bounds, extraLayers })) {
         if (tile.empty) continue;
         const file = join(OUT_DIR, dir, version, String(tile.z), String(tile.x), `${tile.y}.pbf`);
         mkdirSync(dirname(file), { recursive: true });
@@ -1636,7 +1644,7 @@ function main(): void {
   // Every tile set that changes with time, split into the same eras (Phase 5, decision 10). The
   // land parts only matter up close, so they're left out of the default tiles below COAST_MIN_ZOOM.
   const timed: TimedTileSet[] = [
-    { key: 'borders', dir: 'tiles', layer: TILE_LAYER, collection: borders.collection, bounds: borders.bounds, sources: borders.sources, extraLayers: { lines: borders.lines, labels: borders.labels, land: { collection: borders.land, minZoom: COAST_MIN_ZOOM } } },
+    { key: 'borders', dir: 'tiles', layer: TILE_LAYER, collection: borders.collection, bounds: borders.bounds, sources: borders.sources, maxZoom: DEFAULT_MAP_MAX_ZOOM, extraLayers: { lines: borders.lines, labels: borders.labels, land: { collection: borders.land, minZoom: COAST_MIN_ZOOM } } },
     { key: 'dejure', dir: 'dejure-tiles', layer: 'dejure', collection: dejure.collection, bounds: dejure.bounds, sources: dejure.sources, extraLayers: { lines: dejure.lines, labels: dejure.labels } },
     { key: 'second', dir: 'second-tiles', layer: 'second', collection: second.collection, bounds: second.bounds, sources: second.sources, extraLayers: { lines: second.lines } },
     // The baseline only when there's something outside the default map's imports (Phase 5).
@@ -1649,7 +1657,7 @@ function main(): void {
   ];
   const eras = chooseEras(timed.flatMap(eraItems), FAR_FUTURE);
   const versions = timed.map((set) =>
-    eras.map((era) => writeTiles(set.dir, set.layer, forEra(set.collection, era), set.bounds, extraForEra(set.extraLayers, era))),
+    eras.map((era) => writeTiles(set.dir, set.layer, forEra(set.collection, era), set.bounds, extraForEra(set.extraLayers, era), 0, set.maxZoom ?? TILE_MAX_ZOOM)),
   );
   // The base map up close, over the imports' areas (all of them together). It doesn't change with time.
   const areaList = [...importAreas(ds).values()].flat();
@@ -1685,16 +1693,16 @@ function main(): void {
   const extra = Object.fromEntries([
     ...timed.slice(1).map((set, i) => [
       set.key,
-      { dir: set.dir, layer: set.layer, bounds: set.bounds, versions: versions[i + 1], ...(set.sources ? { sources: set.sources } : {}) },
+      { dir: set.dir, layer: set.layer, bounds: set.bounds, versions: versions[i + 1], maxzoom: set.maxZoom ?? TILE_MAX_ZOOM, ...(set.sources ? { sources: set.sources } : {}) },
     ]),
-    ...(coastVersion && coastBox ? [['coast', { dir: 'coast-tiles', layer: 'coast', bounds: coastBox, version: coastVersion, minzoom: COAST_MIN_ZOOM }]] : []),
+    ...(coastVersion && coastBox ? [['coast', { dir: 'coast-tiles', layer: 'coast', bounds: coastBox, version: coastVersion, minzoom: COAST_MIN_ZOOM, maxzoom: TILE_MAX_ZOOM }]] : []),
   ]);
   writeFileSync(
     join(OUT_DIR, 'tiles.json'),
     JSON.stringify({
       layer: TILE_LAYER,
       minzoom: 0,
-      maxzoom: TILE_MAX_ZOOM,
+      maxzoom: DEFAULT_MAP_MAX_ZOOM,
       bounds: borders.bounds,
       sources: borders.sources,
       precision: borders.precision,
@@ -1726,7 +1734,7 @@ function main(): void {
     `Built public/data: ${borders.collection.features.length} border features, ${dejure.collection.features.length} de jure, ` +
       `${second.collection.features.length} second-opinion, ${baseline.collection.features.length} baseline, ` +
       `${contested.length} contested, in ${tileCount} tiles ` +
-      `(${(tileBytes / 1e6).toFixed(1)} MB, zoom 0–${TILE_MAX_ZOOM}, empty tiles left out) in ${eras.length} era${eras.length === 1 ? '' : 's'}, ` +
+      `(${(tileBytes / 1e6).toFixed(1)} MB, zoom 0–${DEFAULT_MAP_MAX_ZOOM} for the default map and 0–${TILE_MAX_ZOOM} for the rest, empty tiles left out) in ${eras.length} era${eras.length === 1 ? '' : 's'}, ` +
       `${eraIndex.reduce((n, e) => n + e.changes.length, 0)} change days (${changes.length} changes listed, ${(nearbyBytes / 1e6).toFixed(1)} MB by era), ` +
       `${ds.polities.length} polity files (${(polityBytes / 1e3).toFixed(0)} KB), ${ds.events.length} events.`,
   );

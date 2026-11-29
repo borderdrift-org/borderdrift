@@ -61,8 +61,11 @@ const CONFIG = {
     { name: 'Europe', bbox: { south: 34, west: -25, north: 72, east: 45 }, fromYear: 1900, toYear: 1950 },
   ],
   adminLevel: '2',
-  /** Douglas–Peucker tolerance in degrees (0.005° is about 500 m). */
-  simplifyTolerance: 0.005,
+  /**
+   * Douglas–Peucker tolerance in degrees: 0.001° is about 100 m (0.005°, about 500 m, until Phase 6
+   * step 5; the maintainers chose 100 m on 2026-11-22, measured in docs/measurements, section 7).
+   */
+  simplifyTolerance: 0.001,
   /** Decimal places kept in coordinates (4 is about 11 m). */
   coordinateDecimals: 4,
 };

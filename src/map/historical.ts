@@ -63,9 +63,22 @@ interface TileIndex {
    */
   extra?: Record<
     string,
-    { dir: string; layer: string; bounds: [number, number, number, number]; versions?: string[]; version?: string; minzoom?: number; sources?: string[] }
+    {
+      dir: string;
+      layer: string;
+      bounds: [number, number, number, number];
+      versions?: string[];
+      version?: string;
+      minzoom?: number;
+      /** Its own highest zoom (Phase 6 step 5: only the default map goes past 7); else the top-level one. */
+      maxzoom?: number;
+      sources?: string[];
+    }
   >;
 }
+
+/** The zoom whose tiles "what each source says here" reads (see recordsAt). */
+const SPOT_ZOOM = 7;
 
 /** The tile sets split by era, as MapLibre source IDs, with their folders under public/data/. */
 const TIMED_SOURCES = [
@@ -443,7 +456,9 @@ export class HistoricalLayers {
       // Cliopatria outside the default map's area: the same source as the second opinion.
       ...(index.extra?.baseline?.versions ? [{ set: 'second' as const, ...index.extra.baseline, version: index.extra.baseline.versions[era] }] : []),
     ];
-    const z = index.maxzoom;
+    // Zoom 7: every tile set has its tiles there (only the default map goes higher, since Phase 6
+    // step 5), and finding which shape holds a point needs no more detail.
+    const z = Math.min(SPOT_ZOOM, index.maxzoom);
     const { x, y, px, py } = tileAt(lng, lat, z);
     const found = await Promise.all(
       layers.map(async ({ set, dir, version, layer, bounds, sources }) => {
@@ -541,7 +556,7 @@ export class HistoricalLayers {
         type: 'vector',
         tiles: [`${dataUrl(`${coast.dir}/${coast.version}/`)}{z}/{x}/{y}.pbf`],
         minzoom: coast.minzoom ?? COAST_ZOOM,
-        maxzoom: index.maxzoom,
+        maxzoom: coast.maxzoom ?? index.maxzoom,
         bounds: coast.bounds,
       });
       const kind = (k: string): ExpressionSpecification => ['==', ['get', 'kind'], k];
@@ -683,7 +698,7 @@ export class HistoricalLayers {
         type: 'vector',
         tiles: tileUrls(baseline.dir, baseline.versions[this.era]),
         minzoom: index.minzoom,
-        maxzoom: index.maxzoom,
+        maxzoom: baseline.maxzoom ?? index.maxzoom,
         bounds: baseline.bounds,
         attribution:
           '<a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Borders elsewhere: Cliopatria (CC BY 4.0)</a>',
@@ -729,7 +744,7 @@ export class HistoricalLayers {
         type: 'vector',
         tiles: tileUrls(dejure.dir, dejure.versions?.[this.era] ?? ''),
         minzoom: index.minzoom,
-        maxzoom: index.maxzoom,
+        maxzoom: dejure.maxzoom ?? index.maxzoom,
         bounds: dejure.bounds,
         attribution: '<a href="https://icr.ethz.ch/data/cshapes/">Legal borders: CShapes 2.0 (CC BY-NC-SA 4.0)</a>',
       });
@@ -783,7 +798,7 @@ export class HistoricalLayers {
         type: 'vector',
         tiles: tileUrls(contested.dir, contested.versions?.[this.era] ?? ''),
         minzoom: index.minzoom,
-        maxzoom: index.maxzoom,
+        maxzoom: contested.maxzoom ?? index.maxzoom,
         bounds: contested.bounds,
         // Credits every source they were computed from: Cliopatria too, where it's the map (step 8).
         attribution: `Contested areas: computed from ${[
@@ -827,7 +842,7 @@ export class HistoricalLayers {
         type: 'vector',
         tiles: tileUrls(differ.dir, differ.versions?.[this.era] ?? ''),
         minzoom: index.minzoom,
-        maxzoom: index.maxzoom,
+        maxzoom: differ.maxzoom ?? index.maxzoom,
         bounds: differ.bounds,
         attribution:
           'Sources differ: computed from OpenHistoricalMap and <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria (CC BY 4.0)</a>',
@@ -863,7 +878,7 @@ export class HistoricalLayers {
         type: 'vector',
         tiles: tileUrls(second.dir, second.versions?.[this.era] ?? ''),
         minzoom: index.minzoom,
-        maxzoom: index.maxzoom,
+        maxzoom: second.maxzoom ?? index.maxzoom,
         bounds: second.bounds,
         attribution:
           '<a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Second opinion: Cliopatria (CC BY 4.0)</a>',
