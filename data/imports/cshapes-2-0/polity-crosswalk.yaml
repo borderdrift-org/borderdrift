@@ -77,6 +77,15 @@
     - polity: united-kingdom-of-great-britain-and-ireland
       kind: same-state
       why: "OpenHistoricalMap's \"United Kingdom of Great Britain and Ireland\" held 100% of CShapes's \"United Kingdom\" (its own unit), and 81% of it lay there (1 July, 1900–1922). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: crown-colony-of-malta
+      kind: dependency
+      why: "OpenHistoricalMap's \"Crown Colony of Malta\" held 100% of CShapes's \"Malta\" (a dependency of \"United Kingdom\"), and 31% of it lay there (1 July, 1900–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: cyprus-protectorate
+      kind: dependency
+      why: "OpenHistoricalMap's \"قبرص البريطانية\" held 100% of CShapes's \"Cyprus\" (a dependency of \"United Kingdom\"), and 51% of it lay there (1 July, 1915–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: mandatory-iraq
+      kind: dependency
+      why: "OpenHistoricalMap's \"Mandatory Iraq\" held 100% of CShapes's \"Iraq\" (a dependency of \"United Kingdom\"), and 99% of it lay there (1 July, 1921–1932). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-220 # France
   matches:
@@ -110,6 +119,28 @@
     - polity: french-republic
       kind: same-state
       why: "OpenHistoricalMap's \"French Republic\" held 100% of CShapes's \"France\" (its own unit), and 65% of it lay there (1 July, 1900–1939). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: french-protectorate-in-morocco
+      kind: dependency
+      why: "OpenHistoricalMap's \"French protectorate in Morocco\" held 91% of CShapes's \"Morocco\" (a dependency of \"France\"), and 83% of it lay there (1 July, 1913–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: french-protectorate-of-tunisia
+      kind: dependency
+      why: "OpenHistoricalMap's \"French protectorate of Tunisia\" held 99% of CShapes's \"Tunisia\" (a dependency of \"France\"), and 92% of it lay there (1 July, 1900–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: state-of-aleppo
+      kind: dependency
+      why: "OpenHistoricalMap's \"State of Aleppo\" held 66% of CShapes's \"Syria\" (a dependency of \"France\"), and 85% of it lay there (1 July, 1921–1921). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: syrian-federation
+      kind: dependency
+      why: "OpenHistoricalMap's \"Syrian Federation\" held 99% of CShapes's \"Syria\" (a dependency of \"France\"), and 89% of it lay there (1 July, 1922–1924). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: state-of-syria
+      kind: dependency
+      why: "OpenHistoricalMap's \"State of Syria\" held 95% of CShapes's \"Syria\" (a dependency of \"France\"), and 96% of it lay there (1 July, 1925–1929). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: state-of-greater-lebanon
+      kind: dependency
+      why: "OpenHistoricalMap's \"State of Greater Lebanon\" held 99% of CShapes's \"Lebanon\" (a dependency of \"France\"), and 88% of it lay there (1 July, 1921–1943). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: syrian-republic
+      kind: dependency
+      until: 1946-01-01
+      why: "OpenHistoricalMap's \"Syrian Republic\" held 97% of CShapes's \"Syria\" (a dependency of \"France\"), and 74% of it lay there (1 July, 1930–1945). Ends the day CShapes makes Syria (652) its own state. Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-365 # Russia (Soviet Union)
   matches:
@@ -675,6 +706,9 @@
     - polity: denmark
       kind: same-state
       why: "OpenHistoricalMap's \"Denmark\" held 100% of CShapes's \"Denmark\" (its own unit), and 21% of it lay there (1 July, 1900–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: kingdom-of-iceland
+      kind: dependency
+      why: "OpenHistoricalMap's \"Kingdom of Iceland\" held 100% of CShapes's \"Iceland\" (a dependency of \"Denmark\"), and 76% of it lay there (1 July, 1918–1941). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-395 # Iceland
   matches:
@@ -732,12 +766,19 @@
     - polity: cliopatria-second-syrian-republic
       kind: same-state
       why: Cliopatria's "Second Syrian Republic" held 99% of CShapes' "Syria" (its own unit), and 98% of it lay there (1 July, 1946–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-09-29.
+    - polity: syrian-republic
+      kind: same-state
+      from: 1946-01-01
+      why: "OpenHistoricalMap's \"Syrian Republic\" held 99% of CShapes's \"Syria\" (its own unit) from 1946 (1 July, 1946–1950); its shapes are cut at 34°N, the edge of the Europe area. Starts the day CShapes makes Syria its own state. Not suggested by npm run suggest-crosswalk (filed under \"No unit held mostly\"); added and reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-660 # Lebanon
   matches:
     - polity: cliopatria-lebanon
       kind: same-state
       why: Cliopatria's "Lebanon" held 91% of CShapes' "Lebanon" (its own unit), and 86% of it lay there (1 July, 1945–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-09-29.
+    - polity: lebanon
+      kind: same-state
+      why: "OpenHistoricalMap's \"Lebanon\" held 99% of CShapes's \"Lebanon\" (its own unit), and 76% of it lay there (1 July, 1945–1950). OpenHistoricalMap starts Lebanon on 1943-11-22, CShapes on 1944-11-22; the year between is left to show as contested, attributed to CShapes. Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-600 # Morocco
   matches:
