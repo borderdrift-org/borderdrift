@@ -583,6 +583,11 @@ The vision is large on purpose. These are the levers, in the order to reach for 
   other set stays at 7, each with its own `maxzoom` in `tiles.json`. With today's data this adds
   43 MB (396 to 438 MB); the re-import at 100 m, with Europe, comes next, after pull request 49
   (gap filling) was merged, and replaces pull request 48 (an older snapshot at 500 m).
+- **Step 5, part 2, the re-import and the Europe review** (2026-12-09): the re-import at 100 m
+  with Europe merged; a safeguard flags polities a re-import leaves without records that a
+  crosswalk still names (pull request 73). Then the maintainers reviewed the Europe crosswalk
+  against OpenHistoricalMap in four batches (87 links), so contested areas are shown again in
+  Europe 1900–1950 (docs/crosswalk-review/europe-openhistoricalmap-1900-1950.md).
 
 **Question 13 and the show-ready slice, approved 2026-11-20:**
 

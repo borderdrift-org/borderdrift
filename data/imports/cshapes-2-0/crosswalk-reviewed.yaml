@@ -29,3 +29,18 @@
     from its "Look closer" list. Stopped before 1945, because Cliopatria has gaps after the war
     (no postwar Poland; Hungary, Bulgaria, and Czechoslovakia missing in 1945–1947) that would
     show as false disputes.
+- area: { south: 34, west: -25, north: 72, east: 45 }
+  from: "1900"
+  until: "1951"
+  reviewed: 2026-12-09
+  map: openhistoricalmap
+  notes: >-
+    Europe, the North African coast, and the Levant, 1900–1950, where OpenHistoricalMap is the map:
+    reviewed with npm run suggest-crosswalk (docs/crosswalk-review/europe-openhistoricalmap-1900-1950.md)
+    in four batches. The maintainers accepted 66 suggested links as they were, the colonies,
+    protectorates, and mandates (with dates for the Syrian Republic), Vichy France, West Germany
+    (as the German Federal Republic), the Alawite State, the State of Damascus, the Levant States,
+    Czechoslovakia after Munich, the southern
+    Italian government of 1943–1945, and the American occupation zone. Occupation regimes, rival
+    and puppet governments, and breakaway states are left unmatched on purpose, so they show as
+    contested.

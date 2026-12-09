@@ -299,7 +299,8 @@ with an effort setting for each step. The ones that affect everyday work:
 - **Cliopatria IDs:** `cliopatria-<name>-<year>`, `…-<year>bce` for BCE rows, and `-2`, `-3`, … for
   further rows with the same name and first year (decision 12).
 - **CShapes covers the world** (1886–2019), still isolated. **Contested areas** are computed only
-  where a crosswalk has been reviewed for those years (East Asia 1900–1950, Europe 1914–1944); the panel says
+  where a crosswalk has been reviewed for those years (East Asia 1900–1950; Europe 1914–1944 against Cliopatria, and 1900–1950 against
+  OpenHistoricalMap since 2026-12-09); the panel says
   "Not yet checked against legal borders here" elsewhere. Crosswalk suggestions are never
   accepted without a maintainer's review.
   - The reviewed places and years are listed in a hand-written `crosswalk-reviewed.yaml` beside
@@ -308,7 +309,9 @@ with an effort setting for each step. The ones that affect everyday work:
     without `crosswalkScopes` isn't limited.
   - **A scope's `map`** (2026-09-29, before OpenHistoricalMap's Europe import) names the
     administered borders its links were reviewed against: CShapes' East Asia scope is
-    `openhistoricalmap`, its Europe scope `cliopatria`. It counts only for that source's records
+    `openhistoricalmap`, its Europe scopes `cliopatria` (1914–1944) and `openhistoricalmap`
+    (1900–1950, reviewed 2026-12-09 in four batches: docs/crosswalk-review/europe-openhistoricalmap-1900-1950.md
+    lists what was linked and what was left contested on purpose). It counts only for that source's records
     (contested areas, and the panel's "Not yet checked"), so a new OpenHistoricalMap region reads
     "Not yet checked" until its own links are reviewed, rather than showing false disputes.
   - **"Sources differ" is limited the same way,** by `data/imports/cliopatria/crosswalk-reviewed.yaml`
