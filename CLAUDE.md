@@ -8,6 +8,9 @@ static site hosted on GitHub Pages.
 The project is called **BorderDrift** (written that way in titles and text; `borderdrift` in
 addresses, package names, and IDs). It was called chronoatlas until 2026-11-20.
 
+Other AI agents work on the project too: [AGENTS.md](AGENTS.md) points them here and adds the rules
+for working alongside each other (own branches, one rulebook).
+
 Repo: https://github.com/borderdrift-org/borderdrift. The plan was approved on 2026-09-26; see
 [Architecture](#architecture) below.
 
