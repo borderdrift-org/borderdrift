@@ -42,6 +42,9 @@
     - polity: cliopatria-united-states-of-america
       kind: dependency
       why: Cliopatria's "United States of America" held 60% of CShapes' "German Federal Republic", "Iceland" (a dependency of "United States of America"), and 52% of it lay there (1 July, 1942–1949). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-09-29.
+    - polity: american-occupation-zone-in-germany
+      kind: dependency
+      why: "OpenHistoricalMap's \"American occupation zone in Germany\" lay 100% inside CShapes's \"German Federal Republic\", which CShapes codes as occupied by the United States from 1945-05-08 to 1949-09-21. (CShapes codes all of West Germany that way, so the British occupation zone is left unmatched and shows as occupied by the United States, attributed to CShapes.) Listed under \"Look closer\" by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-200 # United Kingdom
   matches:
@@ -520,6 +523,9 @@
     - polity: italy-2747870
       kind: same-state
       why: "OpenHistoricalMap's \"Italy\" held 100% of CShapes's \"Italy/Sardinia\" (its own unit), and 87% of it lay there (1 July, 1924–1943). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: italy-2794960
+      kind: same-state
+      why: "OpenHistoricalMap's \"Italy\" of 1943-09-08 to 1945-04-29 (Wikidata Q3752897, \"Kingdom of the South\") lay 85% inside CShapes's \"Italy/Sardinia\", holding 38% of it: the Italian government in the south after the armistice. CShapes keeps Italy as one state through the war; the Italian Social Republic and the German occupation of Italy stay unmatched. Listed under \"Look closer\" by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-339 # Albania
   matches:
