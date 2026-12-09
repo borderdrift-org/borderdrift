@@ -153,6 +153,9 @@
     - polity: state-of-damascus
       kind: dependency
       why: "OpenHistoricalMap's \"State of Damascus\" lay 100% inside CShapes's \"Syria\" (a dependency of \"France\"), holding 29% of it (1 July). A French mandate state like the State of Aleppo; listed under \"Look closer\" by npm run suggest-crosswalk because it held only part of the unit. Reviewed by the maintainers on 2026-12-09."
+    - polity: levant-states
+      kind: dependency
+      why: "OpenHistoricalMap's \"Levant States\" of 1920-08-10 to 1920-09-01, which CShapes codes as France's (Syria and Lebanon, 652 and 660). A French mandate polity like the State of Aleppo. npm run suggest-crosswalk never sampled it (it samples 1 July); the trial showed it as contested with France. Reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-365 # Russia (Soviet Union)
   matches:
@@ -505,6 +508,9 @@
     - polity: czechoslovakia-2692234
       kind: same-state
       why: "OpenHistoricalMap's \"Czechoslovakia\" held 99% of CShapes's \"Czechoslovakia\" (its own unit), and 99% of it lay there (1 July, 1948–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: czechoslovakia-2747874
+      kind: same-state
+      why: "OpenHistoricalMap's \"Czechoslovakia\" of 1938-09-30 to 1939-03-14 (relations 2747874 and 2857482; the state after the Munich Agreement). CShapes keeps Czechoslovakia (315) as one state through these months. npm run suggest-crosswalk never sampled it (it samples 1 July, and this polity existed only between two of them); the trial showed it as contested with Czechoslovakia itself. Reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-325 # Italy/Sardinia
   matches:
