@@ -141,6 +141,15 @@
       kind: dependency
       until: 1946-01-01
       why: "OpenHistoricalMap's \"Syrian Republic\" held 97% of CShapes's \"Syria\" (a dependency of \"France\"), and 74% of it lay there (1 July, 1930–1945). Ends the day CShapes makes Syria (652) its own state. Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: french-state
+      kind: same-state
+      why: "OpenHistoricalMap's \"French State\" held 94% of CShapes's \"France\" (its own unit), and 64% of it lay there (1 July, 1940–1944). Vichy France, matched with France as on the Cliopatria side (2026-09-29); CShapes keeps France as one state through the war. Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-12-09."
+    - polity: alawite-state
+      kind: dependency
+      why: "OpenHistoricalMap's \"Alawite State\" lay 86% inside CShapes's \"Syria\" (a dependency of \"France\"), holding 4% of it (1 July). A French mandate state like the State of Aleppo; listed under \"Look closer\" by npm run suggest-crosswalk because it held only part of the unit. Reviewed by the maintainers on 2026-12-09."
+    - polity: state-of-damascus
+      kind: dependency
+      why: "OpenHistoricalMap's \"State of Damascus\" lay 100% inside CShapes's \"Syria\" (a dependency of \"France\"), holding 29% of it (1 July). A French mandate state like the State of Aleppo; listed under \"Look closer\" by npm run suggest-crosswalk because it held only part of the unit. Reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-365 # Russia (Soviet Union)
   matches:
@@ -409,6 +418,9 @@
     - polity: cliopatria-federal-republic-of-germany
       kind: same-state
       why: Cliopatria's "Federal Republic of Germany" held 95% of CShapes' "German Federal Republic" (its own unit), and 96% of it lay there (1 July, 1950–1950). Suggested by npm run suggest-crosswalk; reviewed by the maintainers on 2026-09-29.
+    - polity: west-germany
+      kind: same-state
+      why: "OpenHistoricalMap's \"West Germany\" held 97% of CShapes's \"German Federal Republic\" (1 July 1949). CShapes codes the unit as occupied by the United States until 1949-09-21, so from 1949-05-23 to then it shows as occupied, attributed to CShapes; npm run suggest-crosswalk suggested a dependency of the United States instead. Reviewed by the maintainers on 2026-12-09."
 
 - unit: cshapes-265 # German Democratic Republic
   matches:
