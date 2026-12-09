@@ -1,0 +1,150 @@
+id: sweden-norway
+wikidata: Q62589
+names:
+  - text: Swēoland-Norþweg
+    lang: ang
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Švédsko-norská
+    lang: cs
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Svensk-norske
+    lang: da
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Schweden-Norwegen
+    lang: de
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Σουηδίας-Νορβηγίας
+    lang: el
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Sweden–Norway
+    lang: en
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Svedio-Norvegio
+    lang: eo
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Suecia-Noruega
+    lang: es
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Suède-Norvège
+    lang: fr
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Swedia-Norwegia
+    lang: id
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Suedia-Norvegia
+    lang: io
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Svezia-Norvegia
+    lang: it
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: スウェーデン＝ノルウェー
+    lang: ja
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: 스웨덴-노르웨이
+    lang: ko
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Švedijos–Norvegijos
+    lang: lt
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Zweden-Noorwegen
+    lang: nl
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Suécia-Noruega
+    lang: pt
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Шведско-норвежская
+    lang: ru
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Švedsko-norveška
+    lang: sl
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: Svensk-norska
+    lang: und
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665
+  - text: 瑞典－挪威聯盟
+    lang: zh
+    start: 1815-10-23
+    end: 1905-10-26
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 2956665

@@ -144,17 +144,17 @@ names:
   - text: Russische Sozialistische Föderative Sowjetrepublik
     lang: de
     start: 1917-12-06
-    end: 1918-01-24
+    end: 1920-04-28
     sources:
       - source: openhistoricalmap
-        locator: name tags on relation 2852344
+        locator: name tags on relations 2852344, 2958036
   - text: Russische Sozialistische Föderative Sowjetrepublik (1917-1918)
     lang: de
     start: 1918-01-24
     end: 1922-12-30
     sources:
       - source: openhistoricalmap
-        locator: name tags on relations 2850854, 2851272, 2957450, 2957452, 2957457, 2957458, 2957470, 2958035, 2958036, 2959040, 2959041, 2959042
+        locator: name tags on relations 2850854, 2851272, 2957450, 2957452, 2957457, 2957458, 2957470, 2958035, 2959040, 2959041, 2959042
   - text: Ρωσική Σοβιετική Ομοσπονδιακή Σοσιαλιστική Δημοκρατία
     lang: el
     start: 1917-12-06

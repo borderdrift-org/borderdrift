@@ -3,43 +3,106 @@
   "source_id": "openhistoricalmap",
   "license": "CC0 1.0 (public domain dedication); see LICENSE.md",
   "endpoint": "https://overpass-api.openhistoricalmap.org/api/interpreter",
-  "query": "[out:json][timeout:900];\nrelation[\"boundary\"=\"administrative\"][\"admin_level\"=\"2\"](10,73,55,150)(if: t[\"start_date\"] < \"1951\" && (!is_tag(\"end_date\") || t[\"end_date\"] > \"1900\"));\nout meta;\nway(r);\nout skel qt;\nnode(w);\nout skel qt;",
-  "retrieved": "2026-09-28T21:29:08.135Z",
-  "data_as_of": "2026-09-28T21:20:00Z",
+  "query": "[out:json][timeout:900];\n(\n  relation[\"boundary\"=\"administrative\"][\"admin_level\"=\"2\"](10,73,55,150)(if: t[\"start_date\"] < \"1951\" && (!is_tag(\"end_date\") || t[\"end_date\"] > \"1900\"));\n  relation[\"boundary\"=\"administrative\"][\"admin_level\"=\"2\"](34,-25,72,45)(if: t[\"start_date\"] < \"1951\" && (!is_tag(\"end_date\") || t[\"end_date\"] > \"1900\"));\n);\nout meta;\nway(r);\nout skel qt;\nnode(w);\nout skel qt;",
+  "retrieved": "2026-11-29T01:22:13.696Z",
+  "data_as_of": "2026-11-29T00:56:48Z",
   "raw_download": {
     "file": "raw/overpass.json (not committed)",
-    "bytes": 106345386,
-    "sha256": "6403fa211f0c4a6ad733c18d545561833a7267692f4b562e3c8f39c59c624137"
+    "bytes": 201892193,
+    "sha256": "285ff49a12b31b2b1521905adc26aa6fc68bc221acf9f23eb9b4945c1e1477e0"
   },
   "settings": {
-    "bbox": {
-      "south": 10,
-      "west": 73,
-      "north": 55,
-      "east": 150
-    },
-    "fromYear": 1900,
-    "toYear": 1950,
+    "areas": [
+      {
+        "name": "East Asia",
+        "bbox": {
+          "south": 10,
+          "west": 73,
+          "north": 55,
+          "east": 150
+        },
+        "fromYear": 1900,
+        "toYear": 1950
+      },
+      {
+        "name": "Europe",
+        "bbox": {
+          "south": 34,
+          "west": -25,
+          "north": 72,
+          "east": 45
+        },
+        "fromYear": 1900,
+        "toYear": 1950
+      }
+    ],
     "adminLevel": "2",
-    "simplifyTolerance": 0.005,
+    "simplifyTolerance": 0.001,
     "coordinateDecimals": 4
   },
   "counts": {
-    "relations_downloaded": 167,
-    "imported": 167,
-    "skipped": 0,
-    "polities": 62
+    "relations_downloaded": 475,
+    "imported": 466,
+    "skipped": 9,
+    "polities": 212
   },
   "decisions": {
     "relation": "OHM boundary=administrative + admin_level=2 relations are imported as \"administers\" (de facto administration). OHM does not distinguish de facto control from de jure sovereignty, so no sovereignty claim is imported. Labelled \"per OpenHistoricalMap\".",
     "end_date": "OHM end_date is read as the first day the boundary no longer applied: OHM chains successive boundaries with the same date as one end_date and the next start_date. On a changeover day we show the successor. (OHM's own viewer shows both on that day.)",
     "no_end_date": "A relation without end_date is imported with end \"ongoing\".",
     "edtf_tags": "Where start_date:edtf or end_date:edtf exist, they are used instead of start_date/end_date.",
+    "date_forms": "Since 2026-09-29: a date with a time of day (1949-04-23T06:00:00+01:00) keeps its day as written, in its own time zone, without the time; \"one of a set\" ([1908-10-04..1908-10-06]) is one of those days, not known which, and is kept as written (uncertain from the first to the last).",
     "polities": "Relations are grouped into one polity by their Wikidata ID, or by English name when there is none. Polity IDs are permanent and recorded in polity-ids.json.",
     "names": "The name and name:<language> tags of each relation are copied, with the dates of the relations that carry them. Tagged \"name\" without a language is recorded as lang \"und\" (the local name).",
-    "geometry": "Each OHM way is simplified once (Douglas–Peucker, 0.005°), so shared borders stay aligned; rings are then assembled, trimmed to the import area, and rounded to 4 decimal places. Edge precision is \"unknown\" because OHM doesn't record it.",
+    "geometry": "Each OHM way is simplified once (Douglas–Peucker, 0.001°), so shared borders stay aligned; rings are then assembled, trimmed to the import areas whose box they reach and whose years they overlap, and rounded to 4 decimal places. Edge precision is \"unknown\" because OHM doesn't record it.",
     "coverage": "No coverage is asserted: OHM does not claim to be complete, so land with no imported boundary is shown as \"no data\", never as \"no state\".",
     "bce": "This import contains no BCE dates. OHM's convention for negative years has not been verified yet."
   },
-  "skipped": []
+  "skipped": [
+    {
+      "relation": 2694422,
+      "name": "Boundary  Finland-USSR 1917-1940, 1944",
+      "reason": "border lines do not join into closed rings"
+    },
+    {
+      "relation": 2694430,
+      "name": "Граница СССР-Финляндия",
+      "reason": "border lines do not join into closed rings"
+    },
+    {
+      "relation": 2695683,
+      "name": "General Government of Lublin",
+      "reason": "border lines do not join into closed rings"
+    },
+    {
+      "relation": 2695684,
+      "name": "Regency Kingdom of Poland",
+      "reason": "border lines do not join into closed rings"
+    },
+    {
+      "relation": 2839234,
+      "name": "German Occupation",
+      "reason": "border lines do not join into closed rings"
+    },
+    {
+      "relation": 2855669,
+      "name": "Poland",
+      "reason": "border lines do not join into closed rings"
+    },
+    {
+      "relation": 2855670,
+      "name": "Poland",
+      "reason": "border lines do not join into closed rings"
+    },
+    {
+      "relation": 2855671,
+      "name": "Poland",
+      "reason": "border lines do not join into closed rings"
+    },
+    {
+      "relation": 2855675,
+      "name": "Poland",
+      "reason": "border lines do not join into closed rings"
+    }
+  ]
 }
